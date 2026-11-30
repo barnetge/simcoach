@@ -8,6 +8,11 @@ Copy these into Google AI Studio (or another AI builder) and fill in the blanks.
 I am a [grade]-grade science teacher. Build a single-page interactive simulation
 for [age range] students that helps them understand [one core concept].
 
+LEARNING OBJECTIVES (every activity must support at least one):
+1. Students will be able to [verb + objective].
+2. Students will be able to [verb + objective].
+3. (optional) Students will be able to [verb + objective].
+
 Standard: [PE code and full text, e.g. "5-LS1-1: Support an argument that plants
 get the materials they need for growth chiefly from air and water."]
 Clarification statement: [paste]

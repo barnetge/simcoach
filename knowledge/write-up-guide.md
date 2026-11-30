@@ -14,7 +14,8 @@ Your submission has two parts. Check each item before you turn it in. The coach 
 ### 1. Target scientific concepts
 
 - [ ] The one core concept, stated plainly.
-- [ ] What children should be able to explain or do after using it.
+- [ ] 1–3 learning objectives: what children should be able to explain or do after using it.
+- [ ] Which part of the simulation supports each objective.
 
 ### 2. AI engineering and prompting strategies
 
